@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste vocacional | Geração Futuro</title>
+    <meta name="description" content="10 perguntas para descobrir quais áreas combinam com você.">
+    <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-teste">
+
+    <!-- CABEÇALHO (igual nas 3 páginas) -->
+    <header class="header">
+        <div class="container">
+            <a class="marca" href="index.html">
+                <img src="img/logo.png" alt="" onerror="this.remove()">
+                <span><span class="m1">Geração</span> <span class="m2">Futuro</span></span>
+            </a>
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste.html" aria-current="page">Teste vocacional</a>
+                <a href="grupo.html">Nosso grupo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <!-- TELA 1: COMEÇO -->
+            <section id="tela-inicio" class="painel">
+                <h1>Teste vocacional</h1>
+                <p class="texto-apoio">São 10 perguntas, cada uma com seis alternativas. Não existe resposta certa ou errada, então responda pensando no que você realmente gosta, não no que esperam de você.</p>
+                <ul class="dicas">
+                    <li>Escolha a alternativa que mais representa você</li>
+                    <li>Dá pra voltar e trocar uma resposta</li>
+                    <li>Nada fica salvo, é só pra você</li>
+                </ul>
+                <button class="botao botao-laranja" id="botao-comecar">Começar o teste</button>
+            </section>
+
+            <!-- TELA 2: PERGUNTAS -->
+            <section id="tela-teste" class="painel escondida" aria-live="polite">
+                <div class="topo-teste">
+                    <span id="numero-questao">Pergunta 1 de 10</span>
+                    <span id="porcentagem">0%</span>
+                </div>
+                <div class="barra" aria-hidden="true">
+                    <div id="progresso"></div>
+                </div>
+
+                <h2 id="pergunta">Pergunta</h2>
+                <div class="opcoes" id="opcoes"></div>
+
+                <div class="navegacao">
+                    <button class="botao botao-contorno" id="botao-voltar">Voltar</button>
+                    <button class="botao botao-roxo" id="botao-proxima" disabled>Próxima</button>
+                </div>
+            </section>
+
+            <!-- TELA 3: RESULTADO -->
+            <section id="tela-resultado" class="painel escondida" aria-live="polite">
+                <p class="texto-apoio">Seu resultado</p>
+                <div class="resultado-destaque">
+                    <div class="emoji-grande" id="resultado-emoji" aria-hidden="true"></div>
+                    <h2 id="resultado-area"></h2>
+                    <p id="resultado-texto"></p>
+                </div>
+
+                <div class="resultado-colunas">
+                    <div>
+                        <h3>Ranking das áreas</h3>
+                        <ol class="ranking" id="ranking"></ol>
+                    </div>
+                    <div>
+                        <h3>Sobre seu perfil</h3>
+                        <p class="texto-apoio" id="resultado-perfil"></p>
+                        <h3 class="sub">Possibilidades para explorar</h3>
+                        <ul class="carreiras" id="resultado-carreiras"></ul>
+                    </div>
+                </div>
+
+                <p class="aviso">Este teste é uma ferramenta de autoconhecimento e orientação. Ele não determina sozinho qual profissão você deve escolher.</p>
+
+                <div class="botoes-resultado">
+                    <button class="botao botao-roxo" id="botao-refazer">Refazer o teste</button>
+                    <a class="botao botao-contorno" href="grupo.html">Conhecer o grupo</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+            <span class="marca"><span class="m1">Geração</span> <span class="m2">Futuro</span></span>
+            <span>Seu futuro começa com uma escolha.</span>
+        </div>
+    </footer>
+
+    <!-- VLibras (tradutor de Libras) -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        if (window.VLibras) new window.VLibras.Widget("https://vlibras.gov.br/app");
+    </script>
+
+    <script src="js/teste.js"></script>
+</body>
+</html>

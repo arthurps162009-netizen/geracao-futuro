@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso grupo | Geração Futuro</title>
+    <meta name="description" content="Conheça os integrantes que criaram o Geração Futuro.">
+    <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO (igual nas 3 páginas) -->
+    <header class="header">
+        <div class="container">
+            <a class="marca" href="index.html">
+                <img src="img/logo.png" alt="" onerror="this.remove()">
+                <span><span class="m1">Geração</span> <span class="m2">Futuro</span></span>
+            </a>
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste.html">Teste vocacional</a>
+                <a href="grupo.html" aria-current="page">Nosso grupo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="grupo-topo">
+            <div class="container">
+                <h1>Quem faz a<br><span>Geração Futuro</span></h1>
+                <p>Conheça os integrantes responsáveis pela criação e pelo desenvolvimento do projeto.</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="container">
+                <!--
+                    Pra trocar a função de alguém, mude o texto do <p>.
+                    Pra adicionar alguém, copie um bloco <li> inteiro.
+                -->
+                <ul class="membros">
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">AP</span>
+                        <div>
+                            <h3>Arthur Pereira</h3>
+                            <p>Financeiro 1</p>
+                        </div>
+                    </li>
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">MW</span>
+                        <div>
+                            <h3>Miguel Weingartner</h3>
+                            <p>Financeiro 2</p>
+                        </div>
+                    </li>
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">VM</span>
+                        <div>
+                            <h3>Vinícius Moreira</h3>
+                            <p>Conclusão & Impacto</p>
+                        </div>
+                    </li>
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">AC</span>
+                        <div>
+                            <h3>Ana Carolina</h3>
+                            <p>Mercado & Demanda</p>
+                        </div>
+                    </li>
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">RR</span>
+                        <div>
+                            <h3>Rafael Rocha</h3>
+                            <p>Diretor Geral</p>
+                        </div>
+                    </li>
+                    <li class="membro">
+                        <span class="avatar" aria-hidden="true">M</span>
+                        <div>
+                            <h3>Monique</h3>
+                            <p>Marketing</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao passos-fundo">
+            <div class="container porque">
+                <h2>Por que criamos o Geração Futuro</h2>
+                <div>
+                    <p>No fim do ensino médio todo mundo pergunta "e aí, vai fazer o quê?". Muita gente ainda não sabe responder, e tudo bem.</p>
+                    <p>O teste vocacional não decide nada por você. Ele mostra as áreas que combinam com o que você já gosta, pra você saber por onde começar.</p>
+                    <p><a class="botao botao-laranja" href="teste.html">Começar o teste</a></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+            <span class="marca"><span class="m1">Geração</span> <span class="m2">Futuro</span></span>
+            <span>Seu futuro começa com uma escolha.</span>
+        </div>
+    </footer>
+
+    <!-- VLibras (tradutor de Libras) -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        if (window.VLibras) new window.VLibras.Widget("https://vlibras.gov.br/app");
+    </script>
+
+</body>
+</html>
